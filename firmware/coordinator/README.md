@@ -20,8 +20,8 @@ Power can be adjusted in zigbee2mqtt config:
 Available TX power values: -20, -18, -15, -12, -10, -9, -6, -5, -3, 0, 1..20
 
 ### LEDs description
-- Green (DIO8) turns OFF when the network is running, blinking when joining enable
-- Red (DIO7) flashed when APS frame received
+- Green (DIO8) turns OFF when the network is running, blinking when joining enable or OsalNV operations performed
+- Red (DIO7) flashed when APS frame received or NV operations performed
 - When stick restarted - both double blinking (depends on zigbee-heardsman status and **disable_led** configuration)
 
 Leds can be turned OFF/ON by zigbee2mqtt config:
@@ -48,6 +48,16 @@ Sources you can download [here](https://github.com/egony/egony.github.io/blob/ma
 ---
 
 ## Changelog
+
+### 2026-12-12
+
+- Increase coordinator capacity (up to 200 devices):
+  - ZDSECMGR_TC_DEVICE_MAX=200
+  - MAX_RTG_ENTRIES=150
+  - NWK_MAX_DEVICE_LIST=200
+  - NVOCMP_NVPAGES=16
+  - HEAPMGR_SIZE=49152
+- LEDs activity: added NV events
 
 ### 2026-02-09
 
