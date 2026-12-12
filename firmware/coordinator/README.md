@@ -57,7 +57,7 @@ Strongly recommended to clear the memory after flashing (look about it on [cc265
   - NWK_MAX_DEVICE_LIST=200
   - NVOCMP_NVPAGES=16
   - HEAPMGR_SIZE=49152
-- LEDs activity: added NV events
+- LEDs activity: added NV events. Without it cooordinator looks like dead when started/stopped :) 
 
 ### 2026-02-09
 
