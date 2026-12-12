@@ -26,7 +26,7 @@ Available TX power values: -20, -18, -15, -12, -10, -9, -6, -5, -3, 0, 1..20
 
 Leds can be turned OFF/ON by zigbee2mqtt config:
 
-    advanced:
+    serial:
       disable_led: true
 
 ### Buttons description
