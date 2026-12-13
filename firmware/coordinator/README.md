@@ -51,6 +51,7 @@ Sources you can download [here](https://github.com/egony/egony.github.io/blob/ma
 
 ### 2026-12-12
 
+- SDK 8.33.00.16
 - Increase coordinator capacity (theoretically up to 400 devices, 200 direct):
   - ZDSECMGR_TC_DEVICE_MAX=400
   - MAX_RTG_ENTRIES=150
