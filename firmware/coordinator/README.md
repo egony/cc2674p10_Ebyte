@@ -51,13 +51,14 @@ Sources you can download [here](https://github.com/egony/egony.github.io/blob/ma
 
 ### 2026-12-12
 
-- Increase coordinator capacity (up to 200 devices):
-  - ZDSECMGR_TC_DEVICE_MAX=200
+- Increase coordinator capacity (theoretically up to 400 devices, 200 direct):
+  - ZDSECMGR_TC_DEVICE_MAX=400
   - MAX_RTG_ENTRIES=150
   - NWK_MAX_DEVICE_LIST=200
-  - NVOCMP_NVPAGES=16
+  - NVOCMP_NVPAGES=20
   - HEAPMGR_SIZE=49152
-- LEDs activity: added NV events. Without it cooordinator looks like dead when started/stopped :) 
+- Increase UART RX buffer 32 -> 256
+- LEDs activity: added NV events. Without it coordinator looks like dead when started/stopped :) 
 
 ### 2026-02-09
 
